@@ -61,7 +61,7 @@ WHERE EXISTS (
 );
 
 -- Yorum: Beklenen JOIN toplamı 700, doğru toplam 262'dir; JOIN robot bataryasını görev sayısı kadar
--- tekrar toplar. Atlas-01 ve Kartal-01 üçer, Mars-01 ve Mars-02 ikişer kez sayılır.
+-- tekrar toplar. Atlas-01, Kartal-01 ve Kartal-03 üçer; Mars-01 ve Mars-02 ikişer kez sayılır.
 
 
 -- Soru 5: Robot başına görev sayısı; count(*) ve count(m.id) yan yana
